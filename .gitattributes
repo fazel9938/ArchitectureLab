@@ -1,0 +1,5 @@
+# Preserve the exact bytes used by offline integrity checks.
+/index.html -text
+/service-worker.js -text
+/manifest.webmanifest -text
+/icons/*.png binary
